@@ -1,0 +1,7 @@
+.env
+.venv
+audio_outputs
+*.mp3
+*.wav
+.DS_Store
+.idea
