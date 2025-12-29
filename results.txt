@@ -1,0 +1,113 @@
+
+======================================================================
+TTS LATENCY BENCHMARK
+======================================================================
+
+Configuration:
+  - ElevenLabs Voice ID: XdqI7Ak2zOx7vHl03L2M
+  - ElevenLabs Model: eleven_turbo_v2_5
+  - ElevenLabs Format: mp3_44100_128
+  - Cartesia Voice ID: 37ee814e-f18b-408a-bfda-d419d090e568
+  - Cartesia Model: sonic-3
+  - Cartesia Format: mp3
+  - Resemble Voice UUID: 2a22361f
+  - Number of runs: 5
+  - Output directory: audio_outputs
+
+============================================================
+Testing ElevenLabs (streaming)
+============================================================
+
+  Run 1/5... ✓ Total: 1199ms | TTFB: 694ms | 311842 bytes
+
+  Run 2/5... ✓ Total: 1118ms | TTFB: 675ms | 345279 bytes
+
+  Run 3/5... ✓ Total: 1079ms | TTFB: 697ms | 308080 bytes
+
+  Run 4/5... ✓ Total: 1121ms | TTFB: 676ms | 300139 bytes
+
+  Run 5/5... ✓ Total: 1853ms | TTFB: 1374ms | 291362 bytes
+
+============================================================
+Testing Cartesia (streaming)
+============================================================
+
+  Run 1/5... ✓ Total: 13718ms | TTFB: 3385ms | 920624 bytes
+
+  Run 2/5... ✓ Total: 11512ms | TTFB: 5559ms | 782418 bytes
+
+  Run 3/5... ✓ Total: 6386ms | TTFB: 458ms | 813626 bytes
+
+  Run 4/5... ✓ Total: 6808ms | TTFB: 731ms | 920624 bytes
+
+  Run 5/5... ✓ Total: 6968ms | TTFB: 931ms | 831460 bytes
+
+============================================================
+Testing Resemble.ai (streaming)
+============================================================
+
+  Run 1/5... ✓ Total: 3373ms | TTFB: 551ms | 856466 bytes
+
+  Run 2/5... ✓ Total: 3219ms | TTFB: 476ms | 831770 bytes
+
+  Run 3/5... ✓ Total: 3262ms | TTFB: 485ms | 815894 bytes
+
+  Run 4/5... ✓ Total: 3388ms | TTFB: 468ms | 847646 bytes
+
+  Run 5/5... ✓ Total: 3391ms | TTFB: 463ms | 844118 bytes
+
+
+======================================================================
+BENCHMARK SUMMARY (Streaming Mode)
+======================================================================
+
+Text: "Great to hear from you! Today our topic is shoppin..."
+Text length: 322 characters
+Runs per provider: 5
+
+-------------------------------------------------------------------------------------
+Provider        Avg TTFB     Avg Total    Min TTFB     Min Total    Success
+-------------------------------------------------------------------------------------
+ElevenLabs      823          1274         675          1079         5/5
+Cartesia        2213         9079         458          6386         5/5
+Resemble.ai     489          3326         463          3219         5/5
+-------------------------------------------------------------------------------------
+
+======================================================================
+🏆 SCOREBOARD
+======================================================================
+
+⚡ AVERAGE TTFB - Time to First Byte (most important for voice agents)
+-------------------------------------------------------
+  🥇 1. Resemble.ai        489 ms
+  🥈 2. ElevenLabs         823 ms  (+335ms)
+  🥉 3. Cartesia          2213 ms  (+1724ms)
+
+🚀 BEST TTFB (lowest single measurement)
+-------------------------------------------------------
+  🥇 1. Cartesia           458 ms
+  🥈 2. Resemble.ai        463 ms  (+5ms)
+  🥉 3. ElevenLabs         675 ms  (+217ms)
+
+📊 AVERAGE TOTAL LATENCY (full audio generation)
+-------------------------------------------------------
+  🥇 1. ElevenLabs        1274 ms
+  🥈 2. Resemble.ai       3326 ms  (+2053ms)
+  🥉 3. Cartesia          9079 ms  (+7805ms)
+
+🎯 TTFB CONSISTENCY (lowest standard deviation)
+-------------------------------------------------------
+  🥇 1. Resemble.ai     σ =    36 ms
+  🥈 2. ElevenLabs      σ =   308 ms
+  🥉 3. Cartesia        σ =  2208 ms
+
+======================================================================
+🏆 WINNER (Best TTFB): Resemble.ai
+   Avg TTFB: 489ms | Best TTFB: 463ms | Total Avg: 3326ms
+======================================================================
+
+📁 Audio files saved to: /Users/zaur/Projects/STT-comparator/audio_outputs/
+
+Done!
+
+Process finished with exit code 0
